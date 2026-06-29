@@ -1,0 +1,3 @@
+# Requisitos do projeto Sorveteria Amora & Mel
+simpy>=4.0          # simulador de eventos discretos (obrigatorio)
+matplotlib>=3.5     # graficos do warm-up (opcional)
